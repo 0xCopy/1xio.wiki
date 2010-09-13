@@ -12,6 +12,6 @@ currently 1xio can act as a parsimonious REST daemon that imparts the tools to:
 * serve static content at 500M/s aggregate  -- Megabytes per second (half a gig/per second) on a single 2.x ghz intel core
 * retrieve NNTP hosted content
 * retrieve and proxy http requests 
-* index, but never copy http headers in/outbound 
+* index, but scarcely duplicate http headers in/outbound 
 
-for a self-contained, 4-class bootstrap version see also "1xio on Google code":http://code.google.com/p/1xio
+for a self-contained, dependency-free 4-class bootstrap version see also "1xio on Google code":http://code.google.com/p/1xio
