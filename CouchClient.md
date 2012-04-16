@@ -1,4 +1,3 @@
-
 ### 1xio hosts gwt using 
  
  mvn war:exploded 
@@ -35,7 +34,4 @@ feedstring: /roscreen/_changes?include_docs=true&feed=continuous&heartbeat=45000
 [...] time passes
 
 longpoll heartbeat
-
-<<<<6
-<<<1
-===
+[not shown]
