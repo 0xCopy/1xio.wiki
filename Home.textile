@@ -14,4 +14,4 @@ currently 1xio can act as a parsimonious REST daemon that imparts the tools to:
 * retrieve and proxy http requests 
 * index, but scarcely duplicate http headers in/outbound 
 
-for a self-contained, dependency-free 4-class bootstrap version see also "1xio on Google code":http://code.google.com/p/1xio
+!https://cloud.githubusercontent.com/assets/73514/7016825/b3a60ca8-dca1-11e4-997e-a7cfc8f5bbf5.png(api)!
